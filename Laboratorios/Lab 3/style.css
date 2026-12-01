@@ -1,0 +1,159 @@
+body {
+    margin: 0;
+    background-color: #DED0B8;
+    color: #1E1E1E;
+    text-align: center;
+}
+
+.titulo-portafolio {
+    color: #6B6256;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+h1 {
+    font-size: 50px;
+    margin: 10px 0;
+}
+
+.linea {
+    width: 90%;
+    height: 1px;
+    background-color: #9C8D78;
+    margin: 18px auto;
+}
+
+.contadores {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    width: 90%;
+    margin: auto;
+}
+
+.contadores p {
+    border: 2px solid #9C8D78;
+    border-radius: 8px;
+    padding: 12px;
+    margin: 0;
+}
+
+.contadores strong {
+    display: block;
+    font-size: 28px;
+    margin-top: 5px;
+}
+
+.indicadores {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.muestra {
+    display: inline-block;
+    width: 20px;
+    height: 12px;
+    border: 1px solid #777;
+}
+
+.mapa {
+    width: 96%;
+    margin: auto;
+    overflow-x: auto;
+}
+
+#estacionamiento {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 24px;
+    min-width: 700px;
+    padding: 10px;
+    background-color: #B6AC9C;
+    border-radius: 8px;
+}
+
+.zona h3 {
+    margin: 5px 0 10px;
+}
+
+.cajones {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 4px;
+    padding: 6px;
+    background-color: #F5EFE5;
+    border-radius: 5px;
+}
+
+.cajon {
+    height: 23px;
+    border: 1px solid #777;
+    border-radius: 2px;
+    cursor: pointer;
+    font-size: 11px;
+}
+
+.libre {
+    background-color: #BEBEBE;
+    color: #1E1E1E;
+}
+
+.ocupado {
+    background-color: #1E1E1E;
+    color: white;
+}
+
+.cajon:hover, .cajon:focus-visible {
+    outline: 2px solid #6B6256;
+    outline-offset: 1px;
+}
+
+.propuesta {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    width: 85%;
+    margin: 25px auto;
+    text-align: left;
+}
+
+.propuesta img {
+    width: 30%;
+    border-radius: 8px;
+}
+
+.propuesta p {
+    line-height: 1.5;
+}
+
+.boton-volver {
+    display: inline-block;
+    color: #6B6256;
+    text-decoration: none;
+    font-size: 14px;
+    margin: 15px auto 35px;
+}
+
+.boton-volver:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 650px) {
+    .contadores {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .propuesta {
+        flex-direction: column;
+    }
+
+    .propuesta img {
+        width: 100%;
+    }
+}
